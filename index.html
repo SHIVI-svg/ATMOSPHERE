@@ -1,0 +1,32 @@
+<html> 
+<head><link rel="stylesheet" href="style.css"></head> 
+<body>
+<h1 id="1"></h1>
+<audio id="myAudio">
+    <source src='1.mp3'>
+</audio>
+<video id="bgVideo" loop muted autoplay>
+  <source src="1.mp4"> 
+</video>
+<div id="title">GAME ATMOSPHERE</div>
+<a id="nextpage" href="room.html" target="_blank">
+    NEXT PAGE
+</a>
+<div id="buttons">
+<button onclick="setAtmosphere('darkgreen', 'FOREST', 'Im Still standing.mp3', '1.mp4', 'green')">
+    FOREST
+  </button>
+<button onclick="setAtmosphere('darkgrey', 'CITY', 'lady gaga.mp3', '2.mp4', 'grey')">
+    CITY
+  </button>
+<button onclick="setAtmosphere('purple', 'SPACE', 'skibidi.mp3', '3.mp4', 'purple')">
+    SPACE
+  </button>
+</div>
+<div id="player">
+  <div id="song-name"></div>
+  <div id="song-time">0:00</div>
+</div> 
+<script src="script.js"></script>
+</body>
+</html>

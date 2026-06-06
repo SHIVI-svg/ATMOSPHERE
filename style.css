@@ -1,0 +1,114 @@
+#rooms-containers {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 100px 40px;
+}
+.room-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+#nextpage {
+  display: inline-block;
+  color: white;
+  position: fixed;
+  left: 20px;
+  top: 80%;
+  text-decoration: none;
+  border: 1px solid white;
+  padding: 8px 20px;
+  border-radius: 50px;
+}
+#backpage{
+  display: inline-block;
+  color: white;
+  position: fixed;
+  left: 20px;
+  top: 80%;
+  text-decoration: none;
+  border: 1px solid white;
+  padding: 8px 20px;
+  border-radius: 50px;
+}
+#bgVideo{
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    z-index: -1;
+} 
+#player {
+    position: fixed;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.1);
+    border: 12px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blue(10%);
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    min-width: 200px;
+}
+h1 {
+    position: relative;
+    top: 30px;
+    font-size: 50px;/*  */
+    letter-spacing: 18px;/*расстояние между буквами  */
+    text-transform: uppercase;/* все буквы заглавные  */
+    opacity: 1;/*  прозрачность от 0 до 1 */
+}
+#title {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);/*это тот же трюк что и с кнопками, только по горизонтали*/
+    font-size: 80px;
+    letter-spacing: 5px; /*расстояние между буквами  */
+    color: rgb(0, 255, 208);
+}
+  body {
+    background: #0f0f21; 
+    color: #0f0f21; /*цвет*/
+    font-family: fantasy;  /*шрифт  */
+    text-align: center; /* управляет горизонтальным выравниванием текста */
+    padding: 50px;/*отступ внутри элемента  */
+    display: flex;/*выстраивает элементы в ряд или колонку  */
+    flex-direction: column;/* колонка сверху вниз  */
+    align-items: center;/*по центру по горизонтали  */
+    height: 10vh;/* высота */
+    margin: 0;/* отступ снаружи элемента */
+    gap: 15px; /* размер отступов */
+}
+ #buttons {
+    position: fixed;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+    button {
+        background: rgba(255, 255, 255, 0);
+        color: white;/*цвет*/
+        border: 1px solid red;/*оконтовка вокруг кнопки*/
+        border-radius: 100px;/*резкость закругления оконтовки*/
+        padding: 5px 20px;/*отступ внутри элемента*/
+        font-size: 42px;
+        cursor: pointer;/*меняет курсор на руку при наведении */
+        transition: 0.8s;/*плавная анимация при изменении пример когда наводишься меняется цвет*/
+}
+
+    button:hover {
+        background: rgb(57, 56, 37); /*на какой цвет меняется при наведении */
+}
+/*hover — что происходит когда наводишь мышку*/
